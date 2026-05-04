@@ -1,0 +1,37 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Model and data files (large - optional, may want to keep)
+saved_models/
+processed_data/
+logs/*.png
+logs/*.jpg
+
+# Output videos
+output*.mp4
+
+# Temporary files
+*.tmp
+*.cache
